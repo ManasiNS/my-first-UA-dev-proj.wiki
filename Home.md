@@ -5,5 +5,7 @@ here is my text
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 ## h2
+![adiyogi](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/1aa6cd1a-164d-4f89-a8af-c854ef4b8f3c)
+
 
 ### h3
