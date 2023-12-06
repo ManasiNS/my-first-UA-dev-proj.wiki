@@ -9,5 +9,6 @@ here is my text
 
 <div align="left">
                  <a href="https://www.youtube.com/watch?v=Taii0Yhh80U"> 
+                    <img src="https://img.youtube.com/vi/Z-Taii0Yhh80U/0.jpg" style="width:100%;">
 </div>
 ### h3
