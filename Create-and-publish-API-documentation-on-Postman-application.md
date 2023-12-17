@@ -17,7 +17,11 @@ Postman is a popular collaboration platform for API development which provides a
 
 Make sure to have the latest desktop application version of Postman, else [click here](https://www.postman.com/downloads/) to download.
 
-1. Create a new collection
+## 1. Create a new collection.
+
+Postman collections serve as a convenient way to save, reuse, and share your API requests seamlessly. To create a new collection, click on the "+" icon as illustrated in the below image. Provide a meaningful name to the collection for future reference.
+
+
 
 
 
