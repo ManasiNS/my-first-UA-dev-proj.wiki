@@ -97,7 +97,7 @@ The Publication is now available for the public and will look like this.
 
 ![12-fotor-20231218152040](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/b04759cb-479d-4ae9-84a2-a0ffb4157c96)
 
-### References
+# References
 
 Visit this link to view the detailed video explanation in case you are completely new to Postman: 
 
