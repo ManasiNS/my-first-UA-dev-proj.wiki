@@ -58,6 +58,36 @@ DELETE Request is used to delete a particular record in the data. Enter the endp
 
 On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. This means that the record whose id=6, has been successfully deleted. **Click "Save" to save the request**. We have created a collection called "Product List". 
 
+# Steps to publish the API documentation
+
+## 1. View Documentation
+
+Click on the three dots beside the collection (Product List) and select the "View documentation" option from the dropdown. This gives you an idea of how the documentation looks on publishing it and allows you to do some customizations.
+
+![7-fotor-20231218142610](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/22746de2-1b5b-49d9-aa68-528e8689da0a)
+
+## 2. Thoroughly verify the documentation
+
+The final documentation is displayed, view the documentation carefully before making further changes with respect to content of the documentation. If any changes are required, they can directly be edited on this page. There is a **Table of content** section on the right-hand side which allows you to jump to the particular section. On clicking "Open Request", you will be re-directed to the respective request page.
+
+![8 1-fotor-20231218144411](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/8763a515-10cd-46e0-9bc6-f7dc05d28330)
+
+After reviewing the documentation, click "Publish" button, which is highlighted with a red on the image above. 
+
+## 3. Decide how your publication is seen.
+
+There are various options available on Postman to customize your documentation, to increase its availability and readability. It can be SEO-optimized to ensure its wide reach. The theme and appearance can be changed as per your requirements. URL can be under a custom domain as well. Once the documentation has been configured to your liking, click "Preview Documentation" for the final appearance before publishing.
+
+![9 1-fotor-20231218145234](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/02a93f5b-c366-4dca-b075-b5f3e1834d8d)
+
+ 
+
+
+
+ 
+
+
+
 
 
 
