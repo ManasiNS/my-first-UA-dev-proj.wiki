@@ -80,6 +80,33 @@ There are various options available on Postman to customize your documentation, 
 
 ![9 1-fotor-20231218145234](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/02a93f5b-c366-4dca-b075-b5f3e1834d8d)
 
+## 4. Publish
+
+You can choose to either publish your documentation in a preferred environment or make it available as an open-source documentation through a public URL.
+Click the "Publish" button. 
+
+![10 1-fotor-2023121815319](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/10001703-f4ac-407d-a379-3119aceb57bf)
+
+## 5. URL of the API documentation
+
+ On clicking Publish, you will be redirected to a page that lists your settings and states that the documentation has been published. It also provides the public URL for your API documentation. There are also options to unpublish and change your settings in case of any last-minute corrections.
+
+![11-fotor-20231218151627](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/8744a683-be01-4df9-8bcc-716f03167773)
+
+The Publication is now available for the public and will look like this.
+
+![12-fotor-20231218152040](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/b04759cb-479d-4ae9-84a2-a0ffb4157c96)
+
+### References
+
+Visit this link to view the video explanation: 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+
+
+
+
  
 
 
