@@ -25,10 +25,38 @@ Postman collections serve as a convenient way to save, reuse, and share your API
 
 ## 2. Add requests to your collection.
 
-Add the desired APIs in your collection. Click on "Add a request" to add an API request with your desired method.
+Add the desired APIs in your collection. Click on "Add a request" to add an API request with your desired method. When initiating an API request, the client communicates with the API server through the HTTP protocol. This request includes information about the intended action, such as data retrieval or modification, along with any essential parameters or data needed to execute the request successfully. Postman offers an advantage wherein it allows user to validate and assess the requests before adding them into the documentation.
 
 ![3-fotor-20231218103158](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/1c82041e-44f4-425f-82ad-8d574b87f74c)
 
-## 3. Create a GET request.
-* This documentation has been created with an example for better understanding purpose. The APIs used are taken from [https://fakestoreapi.com/](https://fakestoreapi.com/). *
+## 3. Create requests with respective methods.
+_**This documentation has been created with an example for better understanding purpose. The APIs used are taken from [https://fakestoreapi.com/](https://fakestoreapi.com/).**_
+
+An API endpoint serves as a dedicated URL that functions as a gateway for accessing and manipulating data stored on a server. Usually, the base URL remains the same while the endpoints change corresponding to the desired action.
+
+### > GET Request
+
+When clicked on "Add a request", it will take you to the section where API can be entered, and subsequently desired method can be selected. Description can be added to API requests as well. On the right-hand side, documentation is available. Therefore, side-by-side, you can make changes to the documentation. GET Request retrieves the complete list of all the available products.
+
+![4-fotor-202312181239](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/368dad71-4eba-4981-bc7c-47b240756501)
+
+On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. You can change the format of the response as well. The same steps can be repeated while adding different requests to the collection.
+
+### > POST Request
+
+POST Request is used to add /create a record in the existing data, in this case, the product list. I have created an "id" here, other parameters can be sent in the body of the request, if required.
+
+![5-fotor-20231218124516](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/09cad0a1-9f6b-4c70-89fe-a8dc069610e4)
+
+On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. This means that the new record has been successfully created.
+
+### > DELETE Request
+
+
+
+
+
+
+
+
 
