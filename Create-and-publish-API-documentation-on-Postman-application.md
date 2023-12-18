@@ -99,7 +99,7 @@ The Publication is now available for the public and will look like this.
 
 ### References
 
-Visit this link to view the video explanation: 
+Visit this link to view the detailed video explanation in case you are completely new to Postman: 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/X8ZWNuztB_E/0.jpg)](https://www.youtube.com/watch?v=X8ZWNuztB_E)
 
