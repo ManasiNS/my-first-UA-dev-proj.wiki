@@ -40,7 +40,7 @@ When clicked on "Add a request", it will take you to the section where API can b
 
 ![4-fotor-202312181239](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/368dad71-4eba-4981-bc7c-47b240756501)
 
-On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. You can change the format of the response as well. The same steps can be repeated while adding different requests to the collection.
+On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. **Click "Save" to save the request**. You can change the format of the response as well. The same steps can be repeated while adding different requests to the collection.
 
 ### > POST Request
 
@@ -48,9 +48,16 @@ POST Request is used to add /create a record in the existing data, in this case,
 
 ![5-fotor-20231218124516](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/09cad0a1-9f6b-4c70-89fe-a8dc069610e4)
 
-On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. This means that the new record has been successfully created.
+On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. This means that the new record has been successfully created. **Click "Save" to save the request**.
 
 ### > DELETE Request
+
+DELETE Request is used to delete a particular record in the data. Enter the endpoint and click send.
+
+![6-fotor-2023121813543](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/2c9b2f9c-a8f6-4ff8-bdef-df79997cae93)
+
+On clicking "Send", the response, with 200 status is displayed at the bottom in JSON format. This means that the record whose id=6, has been successfully deleted. **Click "Save" to save the request**. We have created a collection called "Product List". 
+
 
 
 
