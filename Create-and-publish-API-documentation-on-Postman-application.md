@@ -19,6 +19,16 @@ Make sure to have the latest desktop application version of Postman, else [click
 
 ## 1. Create a new collection.
 
-Postman collections serve as a convenient way to save, reuse, and share your API requests seamlessly. To create a new collection, click on the "+" icon as illustrated in the below image. Provide a meaningful name to the collection for future reference. Add a concise description to help the teammates understand the APIs better.
+Postman collections serve as a convenient way to save, reuse, and share your API requests seamlessly. To create a new collection, click on the "+" icon as illustrated in the below image. Choose "Blank collection", and provide a meaningful name to the collection for future reference. Add a concise description to help the teammates understand the APIs better.
 
 ![fotor-202312181072](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/f97eac09-6b40-4c1f-afc9-f771ba236fba)
+
+## 2. Add requests to your collection.
+
+Add the desired APIs in your collection. Click on "Add a request" to add an API request with your desired method.
+
+![3-fotor-20231218103158](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/1c82041e-44f4-425f-82ad-8d574b87f74c)
+
+## 3. Create a GET request.
+ __This documentation has been created with an example for better understanding purpose. The APIs used are taken from [https://fakestoreapi.com/](https://fakestoreapi.com/). __
+__
