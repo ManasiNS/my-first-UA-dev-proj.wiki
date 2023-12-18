@@ -30,5 +30,5 @@ Add the desired APIs in your collection. Click on "Add a request" to add an API 
 ![3-fotor-20231218103158](https://github.com/ManasiNS/my-first-UA-dev-proj/assets/85552254/1c82041e-44f4-425f-82ad-8d574b87f74c)
 
 ## 3. Create a GET request.
- __This documentation has been created with an example for better understanding purpose. The APIs used are taken from [https://fakestoreapi.com/](https://fakestoreapi.com/). __
-__
+* This documentation has been created with an example for better understanding purpose. The APIs used are taken from [https://fakestoreapi.com/](https://fakestoreapi.com/). *
+
